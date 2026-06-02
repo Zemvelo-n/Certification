@@ -1,2 +1,15 @@
 # Certification
 A collection of certificates earned through Coursera, showcasing my continuous learning and professional development journey.
+[Technical Support Fundamental.pdf](https://github.com/user-attachments/files/28500914/Technical.Support.Fundamental.pdf)
+[Generative AI with Large Language Models.pdf](https://github.com/user-attachments/files/28500904/Generative.AI.with.Large.Language.Models.pdf)
+[Supervised Machine Learning_ Regression and Classification.pdf](https://github.com/user-attachments/files/28500886/Supervised.Machine.Learning_.Regression.and.Classification.pdf)
+[ZemveloNdlela_Use AI Responsibly.pdf](https://github.com/user-attachments/files/28500874/ZemveloNdlela_Use.AI.Responsibly.pdf)
+[ZemveloNdlela_Stay Ahead of the AI Curve.pdf](https://github.com/user-attachments/files/28500867/ZemveloNdlela_Stay.Ahead.of.the.AI.Curve.pdf)
+[ZemveloNdlela_Maximize Productivity with AI Tools.pdf](https://github.com/user-attachments/files/28500863/ZemveloNdlela_Maximize.Productivity.with.AI.Tools.pdf)
+[ZemveloNdlela_Introduction to AI.pdf](https://github.com/user-attachments/files/28500859/ZemveloNdlela_Introduction.to.AI.pdf)
+[ZemveloNdlela_Google AI Essentials.pdf](https://github.com/user-attachments/files/28500850/ZemveloNdlela_Google.AI.Essentials.pdf)
+[ZemveloNdlela_Discover the Art of Prompting.pdf](https://github.com/user-attachments/files/28500841/ZemveloNdlela_Discover.the.Art.of.Prompting.pdf)
+[Introduction to Generative AI.pdf](https://github.com/user-attachments/files/28500809/Introduction.to.Generative.AI.pdf)
+[Introduction to Artifical Intelligence (AI).pdf](https://github.com/user-attachments/files/28500804/Introduction.to.Artifical.Intelligence.AI.pdf)
+[AI for Eveyone Certificate.pdf](https://github.com/user-attachments/files/28500798/AI.for.Eveyone.Certificate.pdf)
+[Python for Data Science, AI & Development.pdf](https://github.com/user-attachments/files/28500794/Python.for.Data.Science.AI.Development.pdf)
